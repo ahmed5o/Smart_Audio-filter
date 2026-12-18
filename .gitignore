@@ -1,0 +1,9 @@
+# Build files
+DSP_ESP32/build/
+
+# Audio outputs and recordings
+output_audio/
+recordings/
+
+# VS Code settings (optional)
+.vscode/
